@@ -1,0 +1,4 @@
+人员类型,机构编号,姓名,状态,可处理新群,飞书OpenID（可选）,备注
+student,0001,测试学生,active,否,,
+teaching_teacher,T001,测试教学老师,active,否,,
+academic_admin,A001,默认教务,active,是,ou_请替换为真实OpenID,全系统只能有一名活动默认新群管理员

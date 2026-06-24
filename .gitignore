@@ -1,0 +1,13 @@
+.venv/
+events/
+archive/
+data/
+logs/
+__pycache__/
+*.pyc
+.env
+.credentials/
+credentials*.xml
+HANDOFF.md
+正式名册*.xlsx
+正式名册*.csv
